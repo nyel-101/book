@@ -5,6 +5,7 @@ A project repository for book.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `book.py`
 - `furry/`
 - `fury/`
